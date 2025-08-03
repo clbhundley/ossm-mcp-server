@@ -1,0 +1,31 @@
+{
+  "name": "ossm-websocket-control",
+  "version": "2.0.0",
+  "description": "MCP server for controlling OSSM servo motor via WebSocket commands",
+  "main": "ossm-mcp-server.js",
+  "type": "module",
+  "scripts": {
+    "start": "node ossm-mcp-server.js",
+    "dev": "node --watch ossm-mcp-server.js"
+  },
+  "bin": {
+    "ossm-mcp": "./ossm-mcp-server.js"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.0.0",
+    "axios": "^1.7.0"
+  },
+  "keywords": [
+    "mcp",
+    "ossm",
+    "servo",
+    "motor",
+    "websocket",
+    "esp32"
+  ],
+  "author": "",
+  "license": "MIT",
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}
